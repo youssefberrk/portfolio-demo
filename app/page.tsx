@@ -3,6 +3,7 @@ import { FloatingNav } from "@/Components/ui/floating-navbar";
 import Grid from "@/Components/Grid";
 import Image from "next/image";
 import { FaHome } from "react-icons/fa";
+import RecentProject from "@/Components/RecentProject";
 
 export default function Home() {
 	return (
@@ -23,6 +24,7 @@ export default function Home() {
 				/>
 				<Hero />
 				<Grid />
+				<RecentProject />
 			</div>
 		</main>
 	);
